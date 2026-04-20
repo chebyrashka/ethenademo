@@ -1,0 +1,292 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+
+@font-face {
+  font-family: "Ethena Serif Condensed";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("https://www.goethena.com/wp-content/themes/bigdrop-theme/assets/fonts/EthenaSerrifCondensed/EthenaSerrifCondensedVF.woff2")
+    format("woff2");
+}
+
+:root {
+  --font-sans: "Inter", sans-serif;
+  --font-serif: "Ethena Serif Condensed", serif;
+
+  --font-size-h1: clamp(3.25rem, 6.4vw, 4rem);
+  --font-size-h2: clamp(2.5rem, 5.2vw, 3.25rem);
+  --font-size-h3: clamp(1.75rem, 4vw, 2.5rem);
+  --font-size-h4: clamp(1.5rem, 2.8vw, 1.75rem);
+  --font-size-body-l: clamp(1rem, 1.8vw, 1.125rem);
+  --font-size-body-m: 1rem;
+  --font-size-body-s: 0.875rem;
+
+  --spacing-sm: 40px;
+  --spacing-md: 80px;
+  --spacing-lg: 120px;
+
+  --color-coral: #ca4a2b;
+  --color-white-1000: #fff;
+  --color-white-992: #fdfcfb;
+  --color-white-981: #faf8f7;
+  --color-white-967: #f6f3f1;
+  --color-white-955: #f2efec;
+  --color-white-935: #ece8e5;
+  --color-black-118: #24292e;
+  --color-black-67: #171c21;
+
+  --color-text: var(--color-black-118);
+  --color-text-invert: var(--color-white-992);
+  --color-bg: var(--color-white-992);
+  --color-button-bg: var(--color-black-118);
+  --color-button-text: var(--color-white-992);
+  --color-divider: var(--color-white-935);
+  --color-hover: var(--color-black-67);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-height: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-font-smoothing: antialiased;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-sans);
+  font-size: var(--font-size-body-l);
+  line-height: 1.5;
+  margin: 0;
+  min-width: 320px;
+}
+
+img {
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--color-hover);
+  text-decoration: underline;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button:focus-visible,
+a:focus-visible {
+  outline: 2px solid var(--color-coral);
+  outline-offset: 3px;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-serif);
+  font-weight: 400;
+}
+
+.site-shell {
+  background: var(--color-white-992);
+  min-height: 100vh;
+}
+
+.container {
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 1376px;
+  padding-left: 20px;
+  padding-right: 20px;
+  width: 100%;
+}
+
+.butterbar {
+  background: var(--color-coral);
+  color: var(--color-text-invert);
+  text-align: center;
+}
+
+.butterbar .container {
+  padding-bottom: 10px;
+  padding-top: 10px;
+}
+
+.butterbar p {
+  font-size: var(--font-size-body-s);
+  font-weight: 700;
+  margin: 0;
+}
+
+.butterbar a {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.global-header {
+  background: var(--color-white-992);
+  border-bottom: 1px solid var(--color-divider);
+  position: sticky;
+  top: 0;
+  z-index: 20;
+}
+
+.header-inner {
+  align-items: center;
+  display: flex;
+  gap: 24px;
+  justify-content: space-between;
+  padding-bottom: 20px;
+  padding-top: 20px;
+}
+
+.brand {
+  display: inline-flex;
+  flex: 0 0 auto;
+}
+
+.brand img {
+  display: block;
+  width: 125px;
+}
+
+.primary-nav {
+  align-items: center;
+  display: flex;
+  flex: 1 1 auto;
+  gap: clamp(18px, 4vw, 52px);
+  justify-content: center;
+}
+
+.primary-nav a {
+  color: var(--color-text);
+  font-size: var(--font-size-body-m);
+}
+
+.header-actions {
+  align-items: center;
+  display: flex;
+  flex: 0 0 auto;
+  gap: 12px;
+}
+
+.button {
+  background: var(--color-button-bg);
+  border: 1px solid var(--color-button-bg);
+  border-radius: 6px;
+  color: var(--color-button-text);
+  cursor: pointer;
+  display: inline-block;
+  font-size: var(--font-size-body-m);
+  line-height: 1.5;
+  min-width: 140px;
+  padding: 8px 16px;
+  text-align: center;
+  transition:
+    background 180ms ease,
+    color 180ms ease,
+    border-color 180ms ease;
+  white-space: nowrap;
+}
+
+.button:hover,
+.button:focus-visible {
+  background: var(--color-coral);
+  border-color: var(--color-coral);
+  color: var(--color-white-992);
+  text-decoration: none;
+}
+
+.button.outline {
+  background: transparent;
+  color: var(--color-button-bg);
+}
+
+.button.outline:hover,
+.button.outline:focus-visible {
+  background: var(--color-button-bg);
+  border-color: var(--color-button-bg);
+  color: var(--color-button-text);
+}
+
+.logo-proof {
+  background: var(--color-white-981);
+  border-top: 1px solid var(--color-divider);
+  padding: 44px 0 64px;
+}
+
+.proof-inner {
+  display: grid;
+  gap: 28px;
+}
+
+.proof-inner p {
+  color: var(--color-black-67);
+  font-size: var(--font-size-body-m);
+  font-weight: 700;
+  margin: 0;
+  text-align: center;
+}
+
+.logo-row {
+  align-items: center;
+  display: grid;
+  gap: clamp(24px, 4vw, 60px);
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  opacity: 0.72;
+}
+
+.logo-row img {
+  display: block;
+  margin: 0 auto;
+  max-height: 38px;
+  object-fit: contain;
+}
+
+@media (max-width: 980px) {
+  .primary-nav {
+    display: none;
+  }
+
+  .header-actions .outline {
+    display: none;
+  }
+}
+
+@media (max-width: 700px) {
+  .butterbar {
+    display: none;
+  }
+
+  .header-inner {
+    padding-bottom: 16px;
+    padding-top: 16px;
+  }
+
+  .brand img {
+    width: 112px;
+  }
+
+  .header-actions .button {
+    min-width: 112px;
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+
+  .logo-row {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

@@ -1,0 +1,26 @@
+---
+import "../styles/global.css";
+
+const {
+  title = "Ethena Video Hero",
+  description = "Interactive Ethena-inspired video hero component prototype.",
+} = Astro.props;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="description" content={description} />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link
+      rel="icon"
+      type="image/png"
+      href="https://www.goethena.com/wp-content/uploads/2023/07/cropped-Ethena_Favicon-Coral-496-32x32.png"
+    />
+    <title>{title}</title>
+  </head>
+  <body>
+    <slot />
+  </body>
+</html>

@@ -1,0 +1,56 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import HeroVideo from "../components/HeroVideo.vue";
+---
+
+<BaseLayout
+  title="Ethena Video Hero Prototype"
+  description="A top-of-page video hero prototype based on the current Ethena site."
+>
+  <div class="site-shell">
+    <div class="butterbar">
+      <div class="container">
+        <p>How to decide when to build vs. buy compliance training - <a href="https://info.goethena.com/build-vs-buy-compliance-training-decision-framework">Join us April 30th, RSVP now</a></p>
+      </div>
+    </div>
+
+    <header class="global-header">
+      <div class="container header-inner">
+        <a class="brand" href="https://www.goethena.com/" aria-label="Ethena home">
+          <img
+            src="https://www.goethena.com/wp-content/uploads/2023/03/Ethena_Logo.png"
+            alt="Ethena"
+          />
+        </a>
+
+        <nav aria-label="Main navigation" class="primary-nav">
+          <a href="https://www.goethena.com/courses/">Training</a>
+          <a href="https://www.goethena.com/assignment-automation/">Platform</a>
+          <a href="https://www.goethena.com/resources/">Resources</a>
+        </nav>
+
+        <div class="header-actions">
+          <a class="button outline" href="https://api.goethena.com/login">Admin Log In</a>
+          <a class="button" href="https://www.goethena.com/platform/contact-us/">Let's Talk</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <HeroVideo client:load />
+
+      <section class="logo-proof" aria-label="Customer proof">
+        <div class="container proof-inner">
+          <p>Trusted by People & Compliance teams at</p>
+          <div class="logo-row" aria-hidden="true">
+            <img src="https://www.goethena.com/wp-content/uploads/2023/09/CUST_LOGO_Pinterest.png" alt="" />
+            <img src="https://www.goethena.com/wp-content/uploads/2023/09/CUST_LOGO_Zendesk.png" alt="" />
+            <img src="https://www.goethena.com/wp-content/uploads/2023/09/CUST_LOGO_Figma.png" alt="" />
+            <img src="https://www.goethena.com/wp-content/uploads/2023/09/CUST_LOGO_Notion.png" alt="" />
+            <img src="https://www.goethena.com/wp-content/uploads/logos/CUST_LOGO_Asana.png" alt="" />
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+</BaseLayout>
